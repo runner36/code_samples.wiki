@@ -1,0 +1,7 @@
+Welcome to the code_samples wiki!
+
+---java
+
+---javascript
+
+---php
